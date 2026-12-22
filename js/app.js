@@ -6,6 +6,7 @@
 const EMB = JSON.parse(document.getElementById("kk-embed").textContent);
 const OWNER = EMB.config.repo.owner, REPO = EMB.config.repo.name, BR = EMB.config.repo.data_branch || "data";
 const RAW = `https://raw.githubusercontent.com/${OWNER}/${REPO}/${BR}/`;
+const RAWM = `https://raw.githubusercontent.com/${OWNER}/${REPO}/main/`;
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const nz = a => (a || []).map(v => (v === null ? NaN : v));
@@ -562,7 +563,8 @@ async function probePhone() {
 
 /* ---------------- boot ---------------- */
 async function loadAll() {
-  const own = async (p, d) => { try { return await j(p + "?v=" + Date.now(), 10000); } catch (e) { return d; } };
+  // Actions commits do not trigger a Pages rebuild, so read trained files from the repo first, Pages second
+  const own = async (p, d) => { for (const b of [RAWM, ""]) { try { return await j(b + p + "?v=" + Math.floor(Date.now() / MIN), 10000); } catch (e) { } } return d; };
   const raw = async (p, d) => { try { const r = await j(RAW + p + "?v=" + Math.floor(Date.now() / MIN), 10000); mark("Sunucu", p.replace("live/", ""), true); return r; } catch (e) { mark("Sunucu", p.replace("live/", ""), false); return d; } };
   const [cfgSrv, models, fstats, ew, report, health, drift, cal, latest, track, status] = await Promise.all([
     own("config.json", null), own("models/live.json", null), own("models/feature_stats.json", null), own("models/early_warning.json", null),
@@ -576,7 +578,8 @@ async function loadAll() {
   } else ST.models = models || { models: [] };
   Object.assign(ST, { fstats, ew, report, health, drift, cal, latest, track, status });
   ST.server = !!(models || latest);
-  try { const r = await fetch("stats/rapor.md?v=" + Date.now(), { cache: "no-store" }); ST.rapor = r.ok ? await r.text() : null; } catch (e) { ST.rapor = null; }
+  ST.rapor = null;
+  for (const b of [RAWM, ""]) { try { const r = await fetch(b + "stats/rapor.md?v=" + Math.floor(Date.now() / MIN), { cache: "no-store" }); if (r.ok) { ST.rapor = await r.text(); break; } } catch (e) { } }
 }
 function pills() {
   const coins = ST.cfg.coins.filter(c => SET.coins[c] !== false);
