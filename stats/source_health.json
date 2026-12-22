@@ -1,0 +1,1522 @@
+{
+ "t": 1797898416173,
+ "where": "github-runner",
+ "coins": {
+  "BTC": {
+   "c1": [
+    {
+     "venue": "coinbase",
+     "sym": "BTC-USD",
+     "live": {
+      "ok": true,
+      "ms": 110,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": true,
+      "ms": 383,
+      "n": 61
+     }
+    },
+    {
+     "venue": "okx",
+     "sym": "BTC-USDT",
+     "live": {
+      "ok": true,
+      "ms": 217,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": true,
+      "ms": 307,
+      "n": 61
+     }
+    },
+    {
+     "venue": "kraken",
+     "sym": "XBTUSD",
+     "live": {
+      "ok": true,
+      "ms": 206,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": false,
+      "ms": 2061,
+      "n": 0
+     }
+    },
+    {
+     "venue": "gate",
+     "sym": "BTC_USDT",
+     "live": {
+      "ok": true,
+      "ms": 572,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": false,
+      "ms": 589,
+      "error": "HTTP 400 Bad Request"
+     }
+    },
+    {
+     "venue": "hyperliquid",
+     "sym": "BTC",
+     "live": {
+      "ok": true,
+      "ms": 168,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": false,
+      "ms": 172,
+      "n": 0
+     }
+    }
+   ],
+   "book": {
+    "ok": true,
+    "ms": 91,
+    "n": 2
+   },
+   "trades": {
+    "ok": true,
+    "ms": 65,
+    "n": 1000
+   },
+   "perp": {
+    "okx": {
+     "ok": true,
+     "ms": 2840,
+     "parts": {
+      "fund_live": "ok",
+      "fund_hist": "ok",
+      "oi": "ok",
+      "oi_hist": "ok",
+      "ls_acct": "ok",
+      "ls_top": "ok",
+      "taker": "ok",
+      "liq": "ok",
+      "mark": "ok",
+      "index": "ok",
+      "errors": {}
+     }
+    },
+    "gate": {
+     "ok": true,
+     "ms": 1894,
+     "parts": {
+      "fund_live": "ok",
+      "fund_hist": "ok",
+      "oi": "ok",
+      "oi_hist": "ok",
+      "ls_acct": "ok",
+      "ls_top": "ok",
+      "taker": "ok",
+      "liq": "ok",
+      "mark": "ok",
+      "index": "ok",
+      "errors": {}
+     }
+    },
+    "hyperliquid": {
+     "ok": true,
+     "ms": 432,
+     "parts": {
+      "fund_live": "ok",
+      "fund_hist": "ok",
+      "oi": "ok",
+      "oi_hist": "yok",
+      "ls_acct": "yok",
+      "ls_top": "yok",
+      "taker": "yok",
+      "liq": "yok",
+      "mark": "ok",
+      "index": "ok",
+      "errors": {}
+     }
+    }
+   }
+  },
+  "ETH": {
+   "c1": [
+    {
+     "venue": "coinbase",
+     "sym": "ETH-USD",
+     "live": {
+      "ok": true,
+      "ms": 205,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": true,
+      "ms": 386,
+      "n": 61
+     }
+    },
+    {
+     "venue": "okx",
+     "sym": "ETH-USDT",
+     "live": {
+      "ok": true,
+      "ms": 242,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": true,
+      "ms": 321,
+      "n": 61
+     }
+    },
+    {
+     "venue": "kraken",
+     "sym": "ETHUSD",
+     "live": {
+      "ok": true,
+      "ms": 1086,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": false,
+      "ms": 5257,
+      "n": 0
+     }
+    },
+    {
+     "venue": "gate",
+     "sym": "ETH_USDT",
+     "live": {
+      "ok": true,
+      "ms": 605,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": false,
+      "ms": 609,
+      "error": "HTTP 400 Bad Request"
+     }
+    },
+    {
+     "venue": "hyperliquid",
+     "sym": "ETH",
+     "live": {
+      "ok": true,
+      "ms": 260,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": false,
+      "ms": 203,
+      "n": 0
+     }
+    }
+   ],
+   "book": {
+    "ok": true,
+    "ms": 101,
+    "n": 2
+   },
+   "trades": {
+    "ok": true,
+    "ms": 93,
+    "n": 1000
+   },
+   "perp": {
+    "okx": {
+     "ok": true,
+     "ms": 3429,
+     "parts": {
+      "fund_live": "ok",
+      "fund_hist": "ok",
+      "oi": "ok",
+      "oi_hist": "ok",
+      "ls_acct": "ok",
+      "ls_top": "ok",
+      "taker": "ok",
+      "liq": "ok",
+      "mark": "ok",
+      "index": "ok",
+      "errors": {}
+     }
+    },
+    "gate": {
+     "ok": true,
+     "ms": 1810,
+     "parts": {
+      "fund_live": "ok",
+      "fund_hist": "ok",
+      "oi": "ok",
+      "oi_hist": "ok",
+      "ls_acct": "ok",
+      "ls_top": "ok",
+      "taker": "ok",
+      "liq": "ok",
+      "mark": "ok",
+      "index": "ok",
+      "errors": {}
+     }
+    },
+    "hyperliquid": {
+     "ok": true,
+     "ms": 377,
+     "parts": {
+      "fund_live": "ok",
+      "fund_hist": "ok",
+      "oi": "ok",
+      "oi_hist": "yok",
+      "ls_acct": "yok",
+      "ls_top": "yok",
+      "taker": "yok",
+      "liq": "yok",
+      "mark": "ok",
+      "index": "ok",
+      "errors": {}
+     }
+    }
+   }
+  },
+  "SOL": {
+   "c1": [
+    {
+     "venue": "coinbase",
+     "sym": "SOL-USD",
+     "live": {
+      "ok": true,
+      "ms": 301,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": true,
+      "ms": 384,
+      "n": 61
+     }
+    },
+    {
+     "venue": "okx",
+     "sym": "SOL-USDT",
+     "live": {
+      "ok": true,
+      "ms": 238,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": true,
+      "ms": 335,
+      "n": 61
+     }
+    },
+    {
+     "venue": "kraken",
+     "sym": "SOLUSD",
+     "live": {
+      "ok": true,
+      "ms": 3127,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": false,
+      "ms": 4159,
+      "n": 0
+     }
+    },
+    {
+     "venue": "gate",
+     "sym": "SOL_USDT",
+     "live": {
+      "ok": true,
+      "ms": 561,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": false,
+      "ms": 583,
+      "error": "HTTP 400 Bad Request"
+     }
+    },
+    {
+     "venue": "hyperliquid",
+     "sym": "SOL",
+     "live": {
+      "ok": true,
+      "ms": 262,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": false,
+      "ms": 216,
+      "n": 0
+     }
+    }
+   ],
+   "book": {
+    "ok": true,
+    "ms": 73,
+    "n": 2
+   },
+   "trades": {
+    "ok": true,
+    "ms": 91,
+    "n": 1000
+   },
+   "perp": {
+    "okx": {
+     "ok": true,
+     "ms": 4785,
+     "parts": {
+      "fund_live": "ok",
+      "fund_hist": "ok",
+      "oi": "ok",
+      "oi_hist": "ok",
+      "ls_acct": "ok",
+      "ls_top": "ok",
+      "taker": "ok",
+      "liq": "ok",
+      "mark": "ok",
+      "index": "ok",
+      "errors": {}
+     }
+    },
+    "gate": {
+     "ok": true,
+     "ms": 1794,
+     "parts": {
+      "fund_live": "ok",
+      "fund_hist": "ok",
+      "oi": "ok",
+      "oi_hist": "ok",
+      "ls_acct": "ok",
+      "ls_top": "ok",
+      "taker": "ok",
+      "liq": "ok",
+      "mark": "ok",
+      "index": "ok",
+      "errors": {}
+     }
+    },
+    "hyperliquid": {
+     "ok": true,
+     "ms": 419,
+     "parts": {
+      "fund_live": "ok",
+      "fund_hist": "ok",
+      "oi": "ok",
+      "oi_hist": "yok",
+      "ls_acct": "yok",
+      "ls_top": "yok",
+      "taker": "yok",
+      "liq": "yok",
+      "mark": "ok",
+      "index": "ok",
+      "errors": {}
+     }
+    }
+   }
+  },
+  "HYPE": {
+   "c1": [
+    {
+     "venue": "okx",
+     "sym": "HYPE-USDT",
+     "live": {
+      "ok": true,
+      "ms": 267,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": true,
+      "ms": 218,
+      "n": 61
+     }
+    },
+    {
+     "venue": "hyperliquid",
+     "sym": "HYPE",
+     "live": {
+      "ok": true,
+      "ms": 273,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": false,
+      "ms": 170,
+      "n": 0
+     }
+    },
+    {
+     "venue": "gate",
+     "sym": "HYPE_USDT",
+     "live": {
+      "ok": true,
+      "ms": 589,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": false,
+      "ms": 560,
+      "error": "HTTP 400 Bad Request"
+     }
+    },
+    {
+     "venue": "kraken",
+     "sym": "HYPEUSD",
+     "live": {
+      "ok": true,
+      "ms": 4410,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": false,
+      "ms": 4180,
+      "n": 0
+     }
+    },
+    {
+     "venue": "coinbase",
+     "sym": "HYPE-USD",
+     "live": {
+      "ok": true,
+      "ms": 97,
+      "n": 29
+     },
+     "history_45d": {
+      "ok": true,
+      "ms": 154,
+      "n": 61
+     }
+    }
+   ],
+   "book": {
+    "ok": true,
+    "ms": 397,
+    "n": 2
+   },
+   "trades": {
+    "ok": true,
+    "ms": 191,
+    "n": 500
+   },
+   "perp": {
+    "okx": {
+     "ok": true,
+     "ms": 4654,
+     "parts": {
+      "fund_live": "ok",
+      "fund_hist": "ok",
+      "oi": "ok",
+      "oi_hist": "ok",
+      "ls_acct": "ok",
+      "ls_top": "ok",
+      "taker": "ok",
+      "liq": "ok",
+      "mark": "ok",
+      "index": "ok",
+      "errors": {}
+     }
+    },
+    "hyperliquid": {
+     "ok": true,
+     "ms": 476,
+     "parts": {
+      "fund_live": "ok",
+      "fund_hist": "ok",
+      "oi": "ok",
+      "oi_hist": "yok",
+      "ls_acct": "yok",
+      "ls_top": "yok",
+      "taker": "yok",
+      "liq": "yok",
+      "mark": "ok",
+      "index": "ok",
+      "errors": {}
+     }
+    },
+    "gate": {
+     "ok": true,
+     "ms": 1867,
+     "parts": {
+      "fund_live": "ok",
+      "fund_hist": "ok",
+      "oi": "ok",
+      "oi_hist": "ok",
+      "ls_acct": "ok",
+      "ls_top": "ok",
+      "taker": "ok",
+      "liq": "ok",
+      "mark": "ok",
+      "index": "ok",
+      "errors": {}
+     }
+    }
+   }
+  },
+  "XAUT": {
+   "c1": [
+    {
+     "venue": "okx",
+     "sym": "XAUT-USDT",
+     "live": {
+      "ok": true,
+      "ms": 343,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": true,
+      "ms": 336,
+      "n": 61
+     }
+    },
+    {
+     "venue": "gate",
+     "sym": "XAUT_USDT",
+     "live": {
+      "ok": true,
+      "ms": 659,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": false,
+      "ms": 564,
+      "error": "HTTP 400 Bad Request"
+     }
+    },
+    {
+     "venue": "kraken",
+     "sym": "XAUTUSD",
+     "live": {
+      "ok": true,
+      "ms": 3469,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": false,
+      "ms": 4205,
+      "n": 0
+     }
+    },
+    {
+     "venue": "bitfinex",
+     "sym": "tXAUT:USD",
+     "live": {
+      "ok": true,
+      "ms": 2350,
+      "n": 3
+     },
+     "history_45d": {
+      "ok": false,
+      "ms": 11582,
+      "error": "HTTP 500 Internal Server Error"
+     }
+    }
+   ],
+   "book": {
+    "ok": true,
+    "ms": 249,
+    "n": 2
+   },
+   "trades": {
+    "ok": true,
+    "ms": 185,
+    "n": 500
+   },
+   "perp": {
+    "okx": {
+     "ok": true,
+     "ms": 3955,
+     "parts": {
+      "fund_live": "ok",
+      "fund_hist": "ok",
+      "oi": "ok",
+      "oi_hist": "ok",
+      "ls_acct": "ok",
+      "ls_top": "ok",
+      "taker": "ok",
+      "liq": "ok",
+      "mark": "ok",
+      "index": "ok",
+      "errors": {}
+     }
+    },
+    "gate": {
+     "ok": true,
+     "ms": 1768,
+     "parts": {
+      "fund_live": "ok",
+      "fund_hist": "ok",
+      "oi": "ok",
+      "oi_hist": "ok",
+      "ls_acct": "ok",
+      "ls_top": "ok",
+      "taker": "ok",
+      "liq": "ok",
+      "mark": "ok",
+      "index": "ok",
+      "errors": {}
+     }
+    }
+   }
+  },
+  "BNB": {
+   "c1": [
+    {
+     "venue": "okx",
+     "sym": "BNB-USDT",
+     "live": {
+      "ok": true,
+      "ms": 227,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": true,
+      "ms": 385,
+      "n": 61
+     }
+    },
+    {
+     "venue": "gate",
+     "sym": "BNB_USDT",
+     "live": {
+      "ok": true,
+      "ms": 594,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": false,
+      "ms": 742,
+      "error": "HTTP 400 Bad Request"
+     }
+    },
+    {
+     "venue": "coinbase",
+     "sym": "BNB-USD",
+     "live": {
+      "ok": true,
+      "ms": 119,
+      "n": 26
+     },
+     "history_45d": {
+      "ok": true,
+      "ms": 162,
+      "n": 48
+     }
+    },
+    {
+     "venue": "kraken",
+     "sym": "BNBUSD",
+     "live": {
+      "ok": true,
+      "ms": 171,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": false,
+      "ms": 1057,
+      "n": 0
+     }
+    },
+    {
+     "venue": "hyperliquid",
+     "sym": "BNB",
+     "live": {
+      "ok": true,
+      "ms": 183,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": false,
+      "ms": 274,
+      "n": 0
+     }
+    }
+   ],
+   "book": {
+    "ok": true,
+    "ms": 223,
+    "n": 2
+   },
+   "trades": {
+    "ok": true,
+    "ms": 195,
+    "n": 500
+   },
+   "perp": {
+    "okx": {
+     "ok": true,
+     "ms": 3464,
+     "parts": {
+      "fund_live": "ok",
+      "fund_hist": "ok",
+      "oi": "ok",
+      "oi_hist": "ok",
+      "ls_acct": "ok",
+      "ls_top": "ok",
+      "taker": "ok",
+      "liq": "ok",
+      "mark": "ok",
+      "index": "ok",
+      "errors": {}
+     }
+    },
+    "gate": {
+     "ok": true,
+     "ms": 1800,
+     "parts": {
+      "fund_live": "ok",
+      "fund_hist": "ok",
+      "oi": "ok",
+      "oi_hist": "ok",
+      "ls_acct": "ok",
+      "ls_top": "ok",
+      "taker": "ok",
+      "liq": "ok",
+      "mark": "ok",
+      "index": "ok",
+      "errors": {}
+     }
+    },
+    "hyperliquid": {
+     "ok": true,
+     "ms": 391,
+     "parts": {
+      "fund_live": "ok",
+      "fund_hist": "ok",
+      "oi": "ok",
+      "oi_hist": "yok",
+      "ls_acct": "yok",
+      "ls_top": "yok",
+      "taker": "yok",
+      "liq": "yok",
+      "mark": "ok",
+      "index": "ok",
+      "errors": {}
+     }
+    }
+   }
+  },
+  "LTC": {
+   "c1": [
+    {
+     "venue": "coinbase",
+     "sym": "LTC-USD",
+     "live": {
+      "ok": true,
+      "ms": 97,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": true,
+      "ms": 160,
+      "n": 61
+     }
+    },
+    {
+     "venue": "okx",
+     "sym": "LTC-USDT",
+     "live": {
+      "ok": true,
+      "ms": 191,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": true,
+      "ms": 260,
+      "n": 61
+     }
+    },
+    {
+     "venue": "kraken",
+     "sym": "LTCUSD",
+     "live": {
+      "ok": true,
+      "ms": 174,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": false,
+      "ms": 1215,
+      "n": 0
+     }
+    },
+    {
+     "venue": "gate",
+     "sym": "LTC_USDT",
+     "live": {
+      "ok": true,
+      "ms": 681,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": false,
+      "ms": 547,
+      "error": "HTTP 400 Bad Request"
+     }
+    },
+    {
+     "venue": "hyperliquid",
+     "sym": "LTC",
+     "live": {
+      "ok": true,
+      "ms": 170,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": false,
+      "ms": 169,
+      "n": 0
+     }
+    }
+   ],
+   "book": {
+    "ok": true,
+    "ms": 189,
+    "n": 2
+   },
+   "trades": {
+    "ok": true,
+    "ms": 110,
+    "n": 1000
+   },
+   "perp": {
+    "okx": {
+     "ok": true,
+     "ms": 3000,
+     "parts": {
+      "fund_live": "ok",
+      "fund_hist": "ok",
+      "oi": "ok",
+      "oi_hist": "ok",
+      "ls_acct": "ok",
+      "ls_top": "ok",
+      "taker": "ok",
+      "liq": "ok",
+      "mark": "ok",
+      "index": "ok",
+      "errors": {}
+     }
+    },
+    "gate": {
+     "ok": true,
+     "ms": 1790,
+     "parts": {
+      "fund_live": "ok",
+      "fund_hist": "ok",
+      "oi": "ok",
+      "oi_hist": "ok",
+      "ls_acct": "ok",
+      "ls_top": "ok",
+      "taker": "ok",
+      "liq": "ok",
+      "mark": "ok",
+      "index": "ok",
+      "errors": {}
+     }
+    },
+    "hyperliquid": {
+     "ok": true,
+     "ms": 503,
+     "parts": {
+      "fund_live": "ok",
+      "fund_hist": "ok",
+      "oi": "ok",
+      "oi_hist": "yok",
+      "ls_acct": "yok",
+      "ls_top": "yok",
+      "taker": "yok",
+      "liq": "yok",
+      "mark": "ok",
+      "index": "ok",
+      "errors": {}
+     }
+    }
+   }
+  },
+  "XMR": {
+   "c1": [
+    {
+     "venue": "kraken",
+     "sym": "XMRUSD",
+     "live": {
+      "ok": true,
+      "ms": 634,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": false,
+      "ms": 1058,
+      "n": 0
+     }
+    },
+    {
+     "venue": "gate",
+     "sym": "XMR_USDT",
+     "live": {
+      "ok": false,
+      "ms": 584,
+      "error": "HTTP 400 Bad Request"
+     },
+     "history_45d": {
+      "ok": false
+     }
+    },
+    {
+     "venue": "mexc",
+     "sym": "XMRUSDT",
+     "live": {
+      "ok": false,
+      "ms": 298,
+      "error": "HTTP 400 Bad Request"
+     },
+     "history_45d": {
+      "ok": false
+     }
+    },
+    {
+     "venue": "kucoin",
+     "sym": "XMR-USDT",
+     "live": {
+      "ok": true,
+      "ms": 247,
+      "n": 0
+     },
+     "history_45d": {
+      "ok": false
+     }
+    },
+    {
+     "venue": "bitfinex",
+     "sym": "tXMRUSD",
+     "live": {
+      "ok": true,
+      "ms": 2208,
+      "n": 23
+     },
+     "history_45d": {
+      "ok": true,
+      "ms": 2275,
+      "n": 56
+     }
+    }
+   ],
+   "book": {
+    "ok": true,
+    "ms": 1991,
+    "n": 2
+   },
+   "trades": {
+    "ok": true,
+    "ms": 2361,
+    "n": 1000
+   },
+   "perp": {
+    "gate": {
+     "ok": true,
+     "ms": 1880,
+     "parts": {
+      "fund_live": "ok",
+      "fund_hist": "ok",
+      "oi": "ok",
+      "oi_hist": "ok",
+      "ls_acct": "ok",
+      "ls_top": "ok",
+      "taker": "ok",
+      "liq": "ok",
+      "mark": "ok",
+      "index": "ok",
+      "errors": {}
+     }
+    },
+    "hyperliquid": {
+     "ok": true,
+     "ms": 367,
+     "parts": {
+      "fund_live": "ok",
+      "fund_hist": "ok",
+      "oi": "ok",
+      "oi_hist": "yok",
+      "ls_acct": "yok",
+      "ls_top": "yok",
+      "taker": "yok",
+      "liq": "yok",
+      "mark": "ok",
+      "index": "ok",
+      "errors": {}
+     }
+    }
+   }
+  },
+  "ZEC": {
+   "c1": [
+    {
+     "venue": "coinbase",
+     "sym": "ZEC-USD",
+     "live": {
+      "ok": true,
+      "ms": 88,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": true,
+      "ms": 136,
+      "n": 61
+     }
+    },
+    {
+     "venue": "okx",
+     "sym": "ZEC-USDT",
+     "live": {
+      "ok": true,
+      "ms": 203,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": true,
+      "ms": 282,
+      "n": 61
+     }
+    },
+    {
+     "venue": "kraken",
+     "sym": "ZECUSD",
+     "live": {
+      "ok": true,
+      "ms": 865,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": false,
+      "ms": 1084,
+      "n": 0
+     }
+    },
+    {
+     "venue": "gate",
+     "sym": "ZEC_USDT",
+     "live": {
+      "ok": true,
+      "ms": 791,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": false,
+      "ms": 610,
+      "error": "HTTP 400 Bad Request"
+     }
+    },
+    {
+     "venue": "hyperliquid",
+     "sym": "ZEC",
+     "live": {
+      "ok": true,
+      "ms": 180,
+      "n": 31
+     },
+     "history_45d": {
+      "ok": false,
+      "ms": 180,
+      "n": 0
+     }
+    }
+   ],
+   "book": {
+    "ok": true,
+    "ms": 93,
+    "n": 2
+   },
+   "trades": {
+    "ok": true,
+    "ms": 97,
+    "n": 1000
+   },
+   "perp": {
+    "okx": {
+     "ok": true,
+     "ms": 3487,
+     "parts": {
+      "fund_live": "ok",
+      "fund_hist": "ok",
+      "oi": "ok",
+      "oi_hist": "ok",
+      "ls_acct": "ok",
+      "ls_top": "ok",
+      "taker": "ok",
+      "liq": "ok",
+      "mark": "ok",
+      "index": "ok",
+      "errors": {}
+     }
+    },
+    "gate": {
+     "ok": true,
+     "ms": 1783,
+     "parts": {
+      "fund_live": "ok",
+      "fund_hist": "ok",
+      "oi": "ok",
+      "oi_hist": "ok",
+      "ls_acct": "ok",
+      "ls_top": "ok",
+      "taker": "ok",
+      "liq": "ok",
+      "mark": "ok",
+      "index": "ok",
+      "errors": {}
+     }
+    },
+    "hyperliquid": {
+     "ok": true,
+     "ms": 503,
+     "parts": {
+      "fund_live": "ok",
+      "fund_hist": "ok",
+      "oi": "ok",
+      "oi_hist": "yok",
+      "ls_acct": "yok",
+      "ls_top": "yok",
+      "taker": "yok",
+      "liq": "yok",
+      "mark": "ok",
+      "index": "ok",
+      "errors": {}
+     }
+    }
+   }
+  }
+ },
+ "global": {
+  "deribit_dvol": {
+   "ok": true,
+   "ms": 202,
+   "n": 6
+  },
+  "news": {
+   "ok": true,
+   "ms": 3100,
+   "n": 84
+  },
+  "calendar": {
+   "ok": true,
+   "ms": 450,
+   "n": 0
+  },
+  "coinbase_btc_5m": {
+   "ok": true,
+   "ms": 102,
+   "n": 11
+  },
+  "binance_data_api": {
+   "ok": true,
+   "ms": 584,
+   "n": 31
+  },
+  "okx_host": "https://www.okx.com"
+ },
+ "endpoints": {
+  "coinbase:candles": {
+   "ok": 15,
+   "fail": 0,
+   "last_error": null,
+   "last_ok": 1797898451,
+   "ms": 102
+  },
+  "okx:candles": {
+   "ok": 16,
+   "fail": 0,
+   "last_error": null,
+   "last_ok": 1797898435,
+   "ms": 281
+  },
+  "hyperliquid:candles": {
+   "ok": 14,
+   "fail": 0,
+   "last_error": null,
+   "last_ok": 1797898439,
+   "ms": 180
+  },
+  "kraken:candles": {
+   "ok": 18,
+   "fail": 0,
+   "last_error": null,
+   "last_ok": 1797898437,
+   "ms": 217
+  },
+  "gate:candles": {
+   "ok": 8,
+   "fail": 9,
+   "last_error": "HTTP 400 Bad Request",
+   "last_ok": 1797898438,
+   "ms": 791
+  },
+  "coinbase:book": {
+   "ok": 5,
+   "fail": 0,
+   "last_error": null,
+   "last_ok": 1797898439,
+   "ms": 86
+  },
+  "coinbase:trades": {
+   "ok": 5,
+   "fail": 0,
+   "last_error": null,
+   "last_ok": 1797898439,
+   "ms": 65
+  },
+  "okx:funding": {
+   "ok": 16,
+   "fail": 0,
+   "last_error": null,
+   "last_ok": 1797898440,
+   "ms": 214
+  },
+  "okx:oi": {
+   "ok": 8,
+   "fail": 0,
+   "last_error": null,
+   "last_ok": 1797898440,
+   "ms": 206
+  },
+  "okx:rubik": {
+   "ok": 32,
+   "fail": 0,
+   "last_error": null,
+   "last_ok": 1797898443,
+   "ms": 220
+  },
+  "okx:liq": {
+   "ok": 8,
+   "fail": 0,
+   "last_error": null,
+   "last_ok": 1797898443,
+   "ms": 274
+  },
+  "okx:mark": {
+   "ok": 16,
+   "fail": 0,
+   "last_error": null,
+   "last_ok": 1797898444,
+   "ms": 198
+  },
+  "gate:futures": {
+   "ok": 18,
+   "fail": 0,
+   "last_error": null,
+   "last_ok": 1797898446,
+   "ms": 546
+  },
+  "gate:stats": {
+   "ok": 9,
+   "fail": 0,
+   "last_error": null,
+   "last_ok": 1797898447,
+   "ms": 721
+  },
+  "bitfinex:candles": {
+   "ok": 5,
+   "fail": 1,
+   "last_error": "HTTP 500 Internal Server Error",
+   "last_ok": 1797898440,
+   "ms": 362
+  },
+  "hyperliquid:ctx": {
+   "ok": 8,
+   "fail": 0,
+   "last_error": null,
+   "last_ok": 1797898447,
+   "ms": 186
+  },
+  "hyperliquid:funding": {
+   "ok": 8,
+   "fail": 0,
+   "last_error": null,
+   "last_ok": 1797898447,
+   "ms": 179
+  },
+  "okx:book": {
+   "ok": 3,
+   "fail": 0,
+   "last_error": null,
+   "last_ok": 1797898439,
+   "ms": 249
+  },
+  "okx:trades": {
+   "ok": 3,
+   "fail": 0,
+   "last_error": null,
+   "last_ok": 1797898440,
+   "ms": 184
+  },
+  "mexc:candles": {
+   "ok": 0,
+   "fail": 1,
+   "last_error": "HTTP 400 Bad Request",
+   "last_ok": null,
+   "ms": null
+  },
+  "kucoin:candles": {
+   "ok": 1,
+   "fail": 0,
+   "last_error": null,
+   "last_ok": 1797898436,
+   "ms": 247
+  },
+  "bitfinex:book": {
+   "ok": 1,
+   "fail": 0,
+   "last_error": null,
+   "last_ok": 1797898442,
+   "ms": 254
+  },
+  "bitfinex:trades": {
+   "ok": 1,
+   "fail": 0,
+   "last_error": null,
+   "last_ok": 1797898445,
+   "ms": 514
+  },
+  "deribit:dvol": {
+   "ok": 1,
+   "fail": 0,
+   "last_error": null,
+   "last_ok": 1797898447,
+   "ms": 202
+  },
+  "news:cryptocompare": {
+   "ok": 0,
+   "fail": 1,
+   "last_error": "HTTP 401 Unauthorized",
+   "last_ok": null,
+   "ms": null
+  },
+  "news:coindesk": {
+   "ok": 0,
+   "fail": 1,
+   "last_error": "HTTP 401 Unauthorized",
+   "last_ok": null,
+   "ms": null
+  },
+  "news:rss": {
+   "ok": 3,
+   "fail": 1,
+   "last_error": "HTTP 429 Too Many Requests",
+   "last_ok": 1797898450,
+   "ms": 91
+  },
+  "calendar:ff": {
+   "ok": 1,
+   "fail": 0,
+   "last_error": null,
+   "last_ok": 1797898451,
+   "ms": 449
+  },
+  "binance:candles": {
+   "ok": 1,
+   "fail": 0,
+   "last_error": null,
+   "last_ok": 1797898451,
+   "ms": 584
+  }
+ },
+ "canonical": {
+  "BTC": [
+   "coinbase",
+   "BTC-USD"
+  ],
+  "ETH": [
+   "coinbase",
+   "ETH-USD"
+  ],
+  "SOL": [
+   "coinbase",
+   "SOL-USD"
+  ],
+  "HYPE": [
+   "okx",
+   "HYPE-USDT"
+  ],
+  "XAUT": [
+   "okx",
+   "XAUT-USDT"
+  ],
+  "BNB": [
+   "okx",
+   "BNB-USDT"
+  ],
+  "LTC": [
+   "coinbase",
+   "LTC-USD"
+  ],
+  "XMR": [
+   "bitfinex",
+   "tXMRUSD"
+  ],
+  "ZEC": [
+   "coinbase",
+   "ZEC-USD"
+  ]
+ },
+ "perp_choice": {
+  "BTC": [
+   "okx",
+   "BTC-USDT-SWAP",
+   "BTC-USDT",
+   "BTC",
+   0.01
+  ],
+  "ETH": [
+   "okx",
+   "ETH-USDT-SWAP",
+   "ETH-USDT",
+   "ETH",
+   0.1
+  ],
+  "SOL": [
+   "okx",
+   "SOL-USDT-SWAP",
+   "SOL-USDT",
+   "SOL",
+   1
+  ],
+  "HYPE": [
+   "okx",
+   "HYPE-USDT-SWAP",
+   "HYPE-USDT",
+   "HYPE",
+   0.1
+  ],
+  "XAUT": [
+   "okx",
+   "XAU-USDT-SWAP",
+   "XAU-USDT",
+   "XAU",
+   0.001
+  ],
+  "BNB": [
+   "okx",
+   "BNB-USDT-SWAP",
+   "BNB-USDT",
+   "BNB",
+   0.01
+  ],
+  "LTC": [
+   "okx",
+   "LTC-USDT-SWAP",
+   "LTC-USDT",
+   "LTC",
+   1
+  ],
+  "XMR": [
+   "gate",
+   "XMR_USDT",
+   "XMR_USDT",
+   "XMR",
+   1
+  ],
+  "ZEC": [
+   "okx",
+   "ZEC-USDT-SWAP",
+   "ZEC-USDT",
+   "ZEC",
+   0.01
+  ]
+ },
+ "switched": {}
+}

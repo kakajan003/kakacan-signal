@@ -1,0 +1,100 @@
+{
+ "c1": {
+  "XMR": {
+   "venue": "bitfinex",
+   "rows": 0,
+   "sec": 12
+  },
+  "BTC": {
+   "venue": "coinbase",
+   "rows": 525252,
+   "sec": 305
+  },
+  "ETH": {
+   "venue": "coinbase",
+   "rows": 525251,
+   "sec": 307
+  },
+  "SOL": {
+   "venue": "coinbase",
+   "rows": 525224,
+   "sec": 314
+  },
+  "LTC": {
+   "venue": "coinbase",
+   "rows": 525187,
+   "sec": 310
+  },
+  "HYPE": {
+   "venue": "okx",
+   "rows": 525637,
+   "sec": 1240
+  },
+  "ZEC": {
+   "venue": "coinbase",
+   "rows": 521174,
+   "sec": 304
+  },
+  "XAUT": {
+   "venue": "okx",
+   "rows": 525637,
+   "sec": 1190
+  },
+  "BNB": {
+   "venue": "okx",
+   "rows": 525637,
+   "sec": 1187
+  }
+ },
+ "fund": {
+  "BTC": 294,
+  "ETH": 293,
+  "SOL": 294,
+  "HYPE": 294,
+  "XAUT": 294,
+  "BNB": 293,
+  "LTC": 294,
+  "XMR": 90,
+  "ZEC": 294
+ },
+ "aux5": {
+  "BTC": [
+   34561,
+   34561
+  ],
+  "ETH": [
+   34561,
+   34561
+  ],
+  "SOL": [
+   34561,
+   34561
+  ],
+  "HYPE": [
+   34561,
+   34561
+  ],
+  "XAUT": [
+   34561,
+   34561
+  ],
+  "BNB": [
+   34561,
+   34561
+  ],
+  "LTC": [
+   34561,
+   34561
+  ],
+  "XMR": "HTTP 400 Bad Request",
+  "ZEC": [
+   34561,
+   34561
+  ],
+  "cb:BTC-USD": 34536
+ },
+ "dvol": {
+  "BTC": 8759,
+  "ETH": 8759
+ }
+}
