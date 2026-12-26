@@ -1,0 +1,136 @@
+{
+ "canonical": {
+  "BTC": [
+   "coinbase",
+   "BTC-USD"
+  ],
+  "ETH": [
+   "coinbase",
+   "ETH-USD"
+  ],
+  "SOL": [
+   "coinbase",
+   "SOL-USD"
+  ],
+  "HYPE": [
+   "okx",
+   "HYPE-USDT"
+  ],
+  "XAUT": [
+   "okx",
+   "XAUT-USDT"
+  ],
+  "BNB": [
+   "okx",
+   "BNB-USDT"
+  ],
+  "LTC": [
+   "coinbase",
+   "LTC-USD"
+  ],
+  "XMR": [
+   "bitfinex",
+   "tXMRUSD"
+  ],
+  "ZEC": [
+   "coinbase",
+   "ZEC-USD"
+  ]
+ },
+ "perp": {
+  "BTC": [
+   "okx",
+   "BTC-USDT-SWAP",
+   "BTC-USDT",
+   "BTC",
+   0.01
+  ],
+  "ETH": [
+   "okx",
+   "ETH-USDT-SWAP",
+   "ETH-USDT",
+   "ETH",
+   0.1
+  ],
+  "SOL": [
+   "okx",
+   "SOL-USDT-SWAP",
+   "SOL-USDT",
+   "SOL",
+   1
+  ],
+  "HYPE": [
+   "okx",
+   "HYPE-USDT-SWAP",
+   "HYPE-USDT",
+   "HYPE",
+   0.1
+  ],
+  "XAUT": [
+   "okx",
+   "XAU-USDT-SWAP",
+   "XAU-USDT",
+   "XAU",
+   0.001
+  ],
+  "BNB": [
+   "okx",
+   "BNB-USDT-SWAP",
+   "BNB-USDT",
+   "BNB",
+   0.01
+  ],
+  "LTC": [
+   "okx",
+   "LTC-USDT-SWAP",
+   "LTC-USDT",
+   "LTC",
+   1
+  ],
+  "XMR": [
+   "gate",
+   "XMR_USDT",
+   "XMR_USDT",
+   "XMR",
+   1
+  ],
+  "ZEC": [
+   "okx",
+   "ZEC-USDT-SWAP",
+   "ZEC-USDT",
+   "ZEC",
+   0.01
+  ]
+ },
+ "coverage": {
+  "liq": {
+   "BTC": 1797903326159,
+   "ETH": 1797903326159,
+   "SOL": 1797903326159,
+   "HYPE": 1797903326159,
+   "XAUT": 1797903326159,
+   "BNB": 1797903326159,
+   "LTC": 1797903326159,
+   "XMR": 1797903326159,
+   "ZEC": 1797903326159
+  },
+  "news": 1797903326159
+ },
+ "created": 1797898451,
+ "probe_t": 1797898416173,
+ "backfill_t": 1797902070250,
+ "last_c1": {
+  "BTC": 1798255140000,
+  "ETH": 1798255140000,
+  "SOL": 1798255140000,
+  "HYPE": 1798255140000,
+  "XAUT": 1798255140000,
+  "BNB": 1798255140000,
+  "LTC": 1798255140000,
+  "ZEC": 1798255140000,
+  "XMR": 1798255140000
+ },
+ "last_news_ts": 1798235446000,
+ "macro_day": "2026-12-26",
+ "last_compact": "2026-12-26"
+}
